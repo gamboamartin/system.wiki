@@ -1,4 +1,4 @@
-## Documentación de la función `siguiente_view`
+# Documentación de la función `siguiente_view`
 
 **Ubicación del archivo:** `src/actions.php`
 
